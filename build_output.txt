@@ -1,0 +1,32 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugNavigationResources
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+
+> Task :app:kspDebugKotlin
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/Pet.java:15: There are multiple good constructors and Room will pick the no-arg constructor. You can use the @Ignore annotation to eliminate unwanted constructors.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/Pet.java:15: ownerId column references a foreign key but it is not part of an index. This may trigger full table scans whenever parent table is modified so you are highly advised to create an index that covers this column.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/Pet.java:15: There are multiple good constructors and Room will pick the no-arg constructor. You can use the @Ignore annotation to eliminate unwanted constructors.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:23: The nullable `Collection` (kotlin.collections.MutableList<com.example.petdate.`data`.Pet?>?) return type in a DAO function is meaningless because Room will instead return an empty `Collection` if no rows are returned from the query.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:23: The DAO function return type (kotlin.collections.MutableList<com.example.petdate.`data`.Pet?>?) with the nullable type argument is meaningless because for now Room will never put a null value in a result.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:26: The nullable `Collection` (kotlin.collections.MutableList<com.example.petdate.`data`.Pet?>?) return type in a DAO function is meaningless because Room will instead return an empty `Collection` if no rows are returned from the query.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:26: The DAO function return type (kotlin.collections.MutableList<com.example.petdate.`data`.Pet?>?) with the nullable type argument is meaningless because for now Room will never put a null value in a result.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:38: The nullable `Collection` (kotlin.collections.MutableList<com.example.petdate.`data`.Match?>?) return type in a DAO function is meaningless because Room will instead return an empty `Collection` if no rows are returned from the query.
+w: [ksp] /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/PetDao.java:38: The DAO function return type (kotlin.collections.MutableList<com.example.petdate.`data`.Match?>?) with the nullable type argument is meaningless because for now Room will never put a null value in a result.
+
+> Task :app:compileDebugKotlin
+
+> Task :app:compileDebugJavaWithJavac
+Note: /Users/pranjalprasun/AndroidStudioProjects/PetDate/app/src/main/java/com/example/petdate/data/AppDatabase.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+[Incubating] Problems report is available at: file:///Users/pranjalprasun/AndroidStudioProjects/PetDate/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 8s
+9 actionable tasks: 9 executed
+Configuration cache entry reused.
